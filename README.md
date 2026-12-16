@@ -2,25 +2,25 @@
 
 <!-- BANNER:START -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/evgeniimatveev/evgeniimatveev/main/assets/298.gif?t=1797330541" alt="Banner" height="420">
+  <img src="https://raw.githubusercontent.com/evgeniimatveev/evgeniimatveev/main/assets/299.gif?t=1797401623" alt="Banner" height="420">
 </p>
-<p align="center"><sub>🌈 Banner 298/367</sub></p>
+<p align="center"><sub>🎞️ Banner 299/367</sub></p>
 <!-- BANNER:END -->
 
 ---
 
 <!-- STATUS:START -->
 <p align="center">
-<img src="https://img.shields.io/static/v1?label=Updated&message=2026-12-15%2010%3A29%20UTC&color=0e8a16&labelColor=30363d&logo=clock&cacheSeconds=60&t=5960" />
+<img src="https://img.shields.io/static/v1?label=Updated&message=2026-12-16%2006%3A14%20UTC&color=0e8a16&labelColor=30363d&logo=clock&cacheSeconds=60&t=5961" />
 <img src="https://img.shields.io/badge/Schedule-24h_5m-2ea44f?cacheSeconds=300" />
-<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/evgeniimatveev/evgeniimatveev/main/badges/next_update.json&cacheSeconds=120&t=5960" />
-<img src="https://img.shields.io/static/v1?label=Next%20Update&message=in%201h%2045m&color=757575&labelColor=30363d&cacheSeconds=600" />
-<img src="https://img.shields.io/badge/Rotation-%235960-1f6feb?cacheSeconds=60" />
-<img src="https://img.shields.io/badge/Commit-9763e34-9cf?cacheSeconds=300" />
-<img src="https://img.shields.io/static/v1?label=Updates&message=571&color=0ea5e9&cacheSeconds=300" />
+<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/evgeniimatveev/evgeniimatveev/main/badges/next_update.json&cacheSeconds=120&t=5961" />
+<img src="https://img.shields.io/static/v1?label=Next%20Update&message=in%206h%2001m&color=757575&labelColor=30363d&cacheSeconds=600" />
+<img src="https://img.shields.io/badge/Rotation-%235961-1f6feb?cacheSeconds=60" />
+<img src="https://img.shields.io/badge/Commit-b8d52ee-9cf?cacheSeconds=300" />
+<img src="https://img.shields.io/static/v1?label=Updates&message=572&color=0ea5e9&cacheSeconds=300" />
 <img src="https://img.shields.io/badge/Event-schedule-8a2be2?cacheSeconds=300" />
 <img src="https://img.shields.io/badge/Mode-auto-grey?cacheSeconds=60" />
-<a href="https://github.com/evgeniimatveev/evgeniimatveev/actions/workflows/smoke.yml"><img src="https://github.com/evgeniimatveev/evgeniimatveev/actions/workflows/smoke.yml/badge.svg?branch=main&t=5960" alt="Daily Smoke (pytest - m smoke)" /></a>
+<a href="https://github.com/evgeniimatveev/evgeniimatveev/actions/workflows/smoke.yml"><img src="https://github.com/evgeniimatveev/evgeniimatveev/actions/workflows/smoke.yml/badge.svg?branch=main&t=5961" alt="Daily Smoke (pytest - m smoke)" /></a>
 </p>
 <!-- STATUS:END -->
 
@@ -168,10 +168,10 @@ This profile is a **self-updating MLOps demo** — a living portfolio showcasing
 
 <!-- BADGES:START -->
 <div align="left">
-<p><img src="https://img.shields.io/github/last-commit/evgeniimatveev/evgeniimatveev?color=red&style=for-the-badge&t=5960" alt="Last Commit"></p>
-<p><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/evgeniimatveev/evgeniimatveev/main/badges/github_followers.json&style=for-the-badge&cacheSeconds=600&t=5960" alt="GitHub Followers"></p>
-<p><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/evgeniimatveev/evgeniimatveev/main/badges/github_stars.json&style=for-the-badge&cacheSeconds=600&t=5960" alt="GitHub Stars"></p>
-<p><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/evgeniimatveev/evgeniimatveev/main/badges/total_updates.json&style=for-the-badge&cacheSeconds=120&t=5960" alt="Total Updates"></p>
+<p><img src="https://img.shields.io/github/last-commit/evgeniimatveev/evgeniimatveev?color=red&style=for-the-badge&t=5961" alt="Last Commit"></p>
+<p><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/evgeniimatveev/evgeniimatveev/main/badges/github_followers.json&style=for-the-badge&cacheSeconds=600&t=5961" alt="GitHub Followers"></p>
+<p><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/evgeniimatveev/evgeniimatveev/main/badges/github_stars.json&style=for-the-badge&cacheSeconds=600&t=5961" alt="GitHub Stars"></p>
+<p><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/evgeniimatveev/evgeniimatveev/main/badges/total_updates.json&style=for-the-badge&cacheSeconds=120&t=5961" alt="Total Updates"></p>
 </div>
 <!-- BADGES:END -->
 
@@ -396,14 +396,14 @@ This profile is a **self-updating MLOps demo** — a living portfolio showcasing
 <details>
   <summary>🪄 Run Meta (click to expand)</summary>
 
-- 📆 Updated (UTC): **2026-12-15 10:29 UTC**
-- 🤖 Run: **#5960** — [open run](https://github.com/evgeniimatveev/evgeniimatveev/actions/runs/49517398187)
-- 🧬 Commit: **9763e34** — [open commit](https://github.com/evgeniimatveev/evgeniimatveev/commit/9763e3436b22fa0d25e0dea53285d8e9ad8af02b)
-- ♻️ Updates (total): **571**
+- 📆 Updated (UTC): **2026-12-16 06:13 UTC**
+- 🤖 Run: **#5961** — [open run](https://github.com/evgeniimatveev/evgeniimatveev/actions/runs/49732179691)
+- 🧬 Commit: **b8d52ee** — [open commit](https://github.com/evgeniimatveev/evgeniimatveev/commit/b8d52ee97d0fa18364199459bda6cd80fb787df2)
+- ♻️ Updates (total): **572**
 - 🌀 Workflow: **Auto Update README** · Job: **update-readme**
 - ✨ Event: **schedule** · 🧑‍💻 Actor: **evgeniimatveev**
 - 🕒 Schedule: **24h_5m**
-- 🌈 Banner: **298/367**
+- 🌈 Banner: **299/367**
 </details>
 
 <!-- RUNMETA:END -->
@@ -413,11 +413,11 @@ This profile is a **self-updating MLOps demo** — a living portfolio showcasing
 
 | Time (UTC) | Run | SHA | Banner | Event/Actor | Insight|
 |---|---|---|---|---|---|
+| 2026-12-16 06:13:43 | 5961 | `b8d52ee` | 299/367 (299.gif) | schedule/evgeniimatveev | 📡 EXPERIMENT → INSIGHT → DEPLOY • RUN #5961 — KEEP THE CORE WARM AND ROBUST 🔧 &#124; HALFWAY THERE — KEEP AUTOMATING! 🛠️ ONE SMALL PR BEF… |
 | 2026-12-15 10:29:01 | 5960 | `9763e34` | 298/367 (298.gif) | schedule/evgeniimatveev | 📡 SHIP SMALL, SHIP OFTEN • RUN #5960 — Hibernate And Optimize 🧊 &#124; Keep Up The Momentum! 🔥 Good Morning, Python! Black/ruff, Then Com… |
 | 2026-12-14 04:03:57 | 5959 | `04abcae` | 297/367 (297.gif) | schedule/evgeniimatveev | 📡 RELIABLE ML BY DESIGN • RUN #5959 — Plan Roadmaps With Calm Clarity 🧭 &#124; Start Your Week Strong! 🚀 Park Experiments, Tag Best Runs,… |
 | 2026-12-13 05:01:54 | 5958 | `431dab3` | 296/367 (296.gif) | schedule/evgeniimatveev | 📡 EXPERIMENT → INSIGHT → DEPLOY • RUN #5958 — Warm Your Warehouse With Partition Pruning 🔥 &#124; Prep For An Mlops-filled Week! ⏳ Close … |
 | 2026-12-12 06:17:06 | 5957 | `728c2bf` | 295/367 (295.gif) | schedule/evgeniimatveev | 📡 MLOPS DAILY • RUN #5957 — DARK MODE DASHBOARDS, BRIGHT KPIS 🌌 &#124; WEEKEND AUTOMATION VIBES! 🎉 SPIN UP ENVIRONMENTS, HYDRATE THE FEAT… |
-| 2026-12-11 06:16:22 | 5956 | `d39f625` | 294/367 (294.gif) | schedule/evgeniimatveev | 📡 DATA • PLATFORMS • VALUE • RUN #5956 — Reduce Noise, Raise Signal 📡 &#124; Wrap It Up Like A Pro! ⚡ Warm Up The Dags And Run Smoke Test… |
 
 </details>
 <!-- LOG:END -->
@@ -471,7 +471,7 @@ This profile is a **self-updating MLOps demo** — a living portfolio showcasing
 ---
 
 <!-- INSIGHT:START -->
-🤖 MLOPS Insight: 📡 SHIP SMALL, SHIP OFTEN • RUN #5960 — Hibernate And Optimize 🧊 | Keep Up The Momentum! 🔥 Good Morning, Python! Black/ruff, Then Commit 🐍 🧾
+🤖 MLOPS Insight: 📡 EXPERIMENT → INSIGHT → DEPLOY • RUN #5961 — KEEP THE CORE WARM AND ROBUST 🔧 | HALFWAY THERE — KEEP AUTOMATING! 🛠️ ONE SMALL PR BEFORE BREAKFAST 🍳 ❄️
 <!-- INSIGHT:END -->
 
 ---
