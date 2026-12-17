@@ -509,7 +509,7 @@ This profile is a **self-updating MLOps demo** — a living portfolio showcasing
 ## 🗂️ Repository Index
 
 <!-- REPOS:START -->
-<p align="center"><img src="badges/repo_status.svg?v=08707df3" width="824" alt="Repo health: repos, CI status and language mix"/></p>
+<p align="center"><img src="badges/repo_status.svg?v=c1470cba" width="824" alt="Repo health: repos, CI status and language mix"/></p>
 
 <p align="center"><sub><b>37 own repos</b> = <b>23</b> featured projects in <b>Project Portfolio</b> above + <b>14</b> listed here (+ 2 forks) &middot; every repo appears once</sub></p>
 
@@ -549,7 +549,7 @@ This profile is a **self-updating MLOps demo** — a living portfolio showcasing
 | Repo | What it is | Lang | CI | Updated | ⭐ |
 |---|---|---|:-:|---|--:|
 | [**snk**](https://github.com/evgeniimatveev/snk) <sub>fork</sub> | 🟩⬜ Generates a snake game from a github user contributions graph and output a screen capt… | 🔷 TypeScript | ⚪ | 6w ago | 7 |
-| [**github-profile-trophy**](https://github.com/evgeniimatveev/github-profile-trophy) <sub>fork</sub> | 🏆 Add dynamically generated GitHub Stat Trophies  on your readme | 🔷 TypeScript | ⚪ | 2mo ago | 6 |
+| [**github-profile-trophy**](https://github.com/evgeniimatveev/github-profile-trophy) <sub>fork</sub> | 🏆 Add dynamically generated GitHub Stat Trophies  on your readme | 🔷 TypeScript | ⚪ | 3mo ago | 6 |
 
 </details>
 
